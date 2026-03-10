@@ -1,0 +1,15 @@
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      - MYSQL_ROOT_HOSTS=%
+      - MYSQL_ALLOW_EMPTY_PASSWORD=yes
+    volumes:
+      - "./:/cs738"
+      - "cs738-mysql-data:/var/lib/mysql"
+    ports:
+      - "3306:3306"
+
+volumes:
+  cs738-mysql-data:
+
