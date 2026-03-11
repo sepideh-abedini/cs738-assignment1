@@ -25,14 +25,14 @@ docker compose exec -it -w /cs738 mysql bash
 5. **Initialize database:**
 ```bash
 # inside the container
-mysql -u root -p < create.sql
+mysql -u root < create.sql
 ```
-> When prompted for a password, press Enter (leave it empty).
+> If prompted for a password, press Enter (leave it empty).
 
 6. **Run queries:**
 ```
 # inside the container
-mysql -u root -p Assignment_One < queries/1.sql
+mysql -u root Assignment_One < queries/1.sql
 ```
 
 6. **Cleanup:**
